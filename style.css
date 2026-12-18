@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #243047;
+  background: #f3f6fb;
+}
+header {
+  text-align: center;
+  padding: 30px 16px;
+  color: white;
+  background: linear-gradient(120deg, #243b70, #4169a8);
+}
+header h1 { margin: 0 0 8px; font-size: clamp(24px, 5vw, 34px); }
+header p { margin: 0; }
+main { width: min(900px, 92%); margin: 24px auto; }
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.card, .panel {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 3px 14px rgba(30, 50, 80, .08);
+}
+.card h2 { margin: 0 0 10px; font-size: 16px; }
+.card p { margin: 0; font-size: 24px; font-weight: bold; overflow-wrap: anywhere; }
+.income-card { border-top: 4px solid #23966a; }
+.expense-card { border-top: 4px solid #d65353; }
+.balance-card { border-top: 4px solid #4776c5; }
+.panel { margin-bottom: 18px; }
+.panel h2 { margin-top: 0; }
+form { display: grid; gap: 9px; }
+label { font-weight: bold; font-size: 14px; }
+input, select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd3df;
+  border-radius: 7px;
+  font-size: 16px;
+  background: white;
+}
+button {
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 7px;
+  background: #315da8;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { filter: brightness(.94); }
+.list-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.list-heading h2 { margin-bottom: 12px; }
+.secondary { background: #68758a; font-size: 13px; padding: 9px 12px; }
+#transaction-list { list-style: none; padding: 0; margin: 0; }
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-top: 1px solid #e5e9f0;
+}
+.transaction strong { display: block; overflow-wrap: anywhere; }
+.transaction small { color: #697589; }
+.transaction .income { color: #168458; font-weight: bold; white-space: nowrap; }
+.transaction .expense { color: #c43e3e; font-weight: bold; white-space: nowrap; }
+.delete-one {
+  background: #f0f2f6;
+  color: #38465c;
+  padding: 7px 9px;
+  font-size: 12px;
+  margin-left: 8px;
+}
+.note { color: #68758a; font-size: 13px; text-align: center; }
+footer { text-align: center; padding: 20px; color: #68758a; }
+@media (max-width: 620px) {
+  .summary { grid-template-columns: 1fr; }
+  .card p { font-size: 22px; }
+}
